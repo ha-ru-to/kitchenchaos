@@ -5,6 +5,7 @@ public interface IKitchenObjectParent {
 
     public KitchenObject GetKitchenObject();
     public void SetKitchenObject(KitchenObject kitchenObject);
+    public void SetKitchenObj(KitchenObject kitchenObject);
 
     public void ClearKitchenObject();
     public bool HasKitchenObject();

@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: e9739e7022559284c815a572513d73ad
+  - enabled: 1
     path: Assets/Scenes/GameScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/LoadingScene.unity
+    guid: 411d206c6a50da04b8999ad630efee36
   m_configObjects:
     com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: 6faad100c7431b94bb5bad8f21657427, type: 2}
     com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 87eb4088f80a3ab44a58a2460c44172c, type: 2}

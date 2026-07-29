@@ -25,6 +25,22 @@ public class KitchenObject : MonoBehaviour {
         transform.localPosition = Vector3.zero;
     }
 
+    public void SetKitchenObjectParent_StoveCounter(IKitchenObjectParent kitchenObjectParent) {
+        if (this.kitchenObjectParent != null) {
+            this.kitchenObjectParent.ClearKitchenObject();
+        }
+
+        this.kitchenObjectParent = kitchenObjectParent;
+
+        if (kitchenObjectParent.HasKitchenObject()) {
+            Debug.LogError("IKitchenObjectParent alreay has a KitchenObject");
+        }
+        kitchenObjectParent.SetKitchenObj(this);
+
+        transform.parent = kitchenObjectParent.GetKitchenObjectHoldPoint();
+        transform.localPosition = Vector3.zero;
+    }
+
     public IKitchenObjectParent GetKitchenObjectParent() {
         return this.kitchenObjectParent;
     }
@@ -35,12 +51,32 @@ public class KitchenObject : MonoBehaviour {
         Destroy(gameObject);
     }
 
+    public bool TryGetPlate(out PlateKitchenObject plateKitchenObject) {
+        if(this is PlateKitchenObject) {
+            plateKitchenObject = this as PlateKitchenObject;
+            return true;
+        } else {
+            plateKitchenObject = null;
+            return false;
+        }
+    }
+
     public static KitchenObject SpawnKitchenObject(KitchenObjectSO kitchenObjectSO, IKitchenObjectParent kitchenObjectParent) {
         Transform kitchenObjectTransform = Instantiate(kitchenObjectSO.prefab);
         
         KitchenObject kitchenObject = kitchenObjectTransform.GetComponent<KitchenObject>();
         
         kitchenObject.SetKitchenObjectParent(kitchenObjectParent);
+
+        return kitchenObject;
+    }
+
+    public static KitchenObject SpawnMeatPatty(KitchenObjectSO kitchenObjectSO, IKitchenObjectParent kitchenObjectParent) {
+        Transform kitchenObjectTransform = Instantiate(kitchenObjectSO.prefab);
+
+        KitchenObject kitchenObject = kitchenObjectTransform.GetComponent<KitchenObject>();
+
+        kitchenObject.SetKitchenObjectParent_StoveCounter(kitchenObjectParent);
 
         return kitchenObject;
     }
