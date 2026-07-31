@@ -162,4 +162,12 @@ public class GameInput : MonoBehaviour {
             })
             .Start();
     }
+
+    public void PauseInput() {
+        playerInputActions.Disable();
+    }
+
+    public void UnpauseInput() {
+        playerInputActions.Enable();
+    }
 }

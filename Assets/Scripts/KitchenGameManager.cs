@@ -91,10 +91,12 @@ public class KitchenGameManager : MonoBehaviour {
         isGamePaused = !isGamePaused;
         if (isGamePaused) {
             Time.timeScale = 0f;
+            GameInput.Instance.PauseInput();
             OnGamePaused?.Invoke(this, EventArgs.Empty);
         } else {
             Time.timeScale = 1f;
             OnGameUnpaused?.Invoke(this, EventArgs.Empty);
+            GameInput.Instance.UnpauseInput();
         }
 
     }

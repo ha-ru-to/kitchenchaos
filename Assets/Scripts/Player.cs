@@ -164,4 +164,6 @@ public class Player: MonoBehaviour, IKitchenObjectParent {
     public void SetKitchenObj(KitchenObject kitchenObject) {
         this.kitchenObject = kitchenObject;
     }
+
+
 }
