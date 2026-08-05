@@ -208,6 +208,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlatesCounter
   counterTopPoint: {fileID: 8167332345652935401}
   plateKitchenObjectSO: {fileID: 11400000, guid: 50b192f73706ec542b761ba1e47a18a9, type: 2}
+  plateKitchenObject: {fileID: 6740119058582875584, guid: 28abab98d8f920340b63833d5f137c16, type: 3}
 --- !u!4 &8167332345652935401 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2646507316137693915, guid: 8f3d18d5fb7ce614b8da66a56813f74f, type: 3}

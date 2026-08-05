@@ -64,7 +64,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7820644329793272782, guid: 8f3d18d5fb7ce614b8da66a56813f74f, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7455886204338885765}
+      addedObject: {fileID: 5536997288503045310}
   m_SourcePrefab: {fileID: 100100000, guid: 8f3d18d5fb7ce614b8da66a56813f74f, type: 3}
 --- !u!4 &2021676022715922335 stripped
 Transform:
@@ -76,7 +76,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7820644329793272782, guid: 8f3d18d5fb7ce614b8da66a56813f74f, type: 3}
   m_PrefabInstance: {fileID: 5564633538264820644}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &7455886204338885765
+--- !u!114 &5536997288503045310
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -88,7 +88,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72673cd259c2b324bb9a831a24999ab5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClearCounter
-  kitchenObjectSO: {fileID: 11400000, guid: 76dc08043533c494ba5f2029baf70904, type: 2}
   counterTopPoint: {fileID: 7603137035182012799}
 --- !u!4 &7603137035182012799 stripped
 Transform:
@@ -279,7 +278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd3970a25ce864b4cbc940334315e308, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SelectedCounterVisual
-  baseCounter: {fileID: 7455886204338885765}
+  baseCounter: {fileID: 5536997288503045310}
   visualGameObjectArray:
   - {fileID: 1562150088171677407}
 --- !u!4 &6905095973562827067 stripped

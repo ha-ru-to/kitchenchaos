@@ -180,7 +180,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CuttingCounter
   counterTopPoint: {fileID: 4307098823975871011}
-  cuttingRecipeSOArray: []
+  cuttingRecipeSOArray:
+  - {fileID: 11400000, guid: f5991c6fbacd4bb438d7533c9c8dfc80, type: 2}
+  - {fileID: 11400000, guid: e61fa86876d9f5148a87cb91c6e33ac6, type: 2}
+  - {fileID: 11400000, guid: b7d31d9fa6ea26d46becb27737e32654, type: 2}
 --- !u!1001 &5393962062853432460
 PrefabInstance:
   m_ObjectHideFlags: 0
